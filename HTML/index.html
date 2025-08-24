@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/jpg" href="icon.jpg"/>
+    <title>FootStar store</title>
+ 
+</head>
+<style>
+    @font-face{
+        font-family: 'Starborn';
+        src: url('Starborn.otf') format('opentype'), url(Starborn.ttf) format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #998c75;
+  }
+h1{
+font-family: 'Starborn', Times, serif;
+font-size: 3em;
+
+text-align: center;
+}
+h2{
+    font-family: cursive;
+    text-align: center;
+    color:#654321;
+}
+.left-h2{
+  text-align: left;
+  margin-left: 30px;
+}
+
+.title-container {
+  width: 100%;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+}
+ 
+  header {
+    text-align: center;
+  }
+ 
+  nav {
+    background-color: #141003;
+    padding: 0,5px;
+  }
+ 
+  main {
+    padding: 20px;
+  }
+  .side-by-side{
+    display: flex;
+  }
+  .left-nav{
+    text-align: left;
+    flex: 1;
+    margin-left: 40px;
+  }
+  .right-nav{
+    text-align: right;
+    flex: 1;
+    margin-right: 40px;
+  }
+  .left-nav, .right-nav {
+            display: inline-block;
+            vertical-align: top;
+      
+        }
+        .left-nav ul, .right-nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .left-nav li {
+            display: inline-block;
+            margin-right: 10px;
+        }
+        .right-nav li{
+            display: inline-block;
+            margin-right: 15px;
+        }
+        .left-nav a, .right-nav a {
+            text-decoration: none;
+            color: #bfb38d;
+           
+        }
+        .left-nav a:hover{
+            color: #af9337;
+            position: relative;
+         transform: translate(-50%);
+            padding: 2px 5px;
+            text-align: center;
+
+        }
+
+        .right-nav a:hover{
+            color: #af9337;
+            position: relative;
+         transform: translate(-50%);
+            padding: 2px 5px;
+        }
+footer {
+  background-color: #141003;
+  padding: 5px 0;
+}
+
+.footer-container {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.navigation,
+.social-media,
+.information,
+.newsletter {
+  flex-basis: 25%;
+  padding: 0 15px;
+}
+
+.navigation h3,
+.social-media h3,
+.information h3,
+.newsletter h3 {
+  color:#998c75;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+
+}
+
+.navigation ul,
+.social-media ul,
+.information ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navigation li,
+.social-media li,
+.information li {
+  margin-bottom: 8px;
+}
+
+.navigation a,
+.social-media a,
+.information a {
+  color: #998c75;
+  text-decoration: none;
+}
+
+.ass form {
+  margin-top: 15px;
+}
+
+.ass input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #998c75;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.ass button {
+  background-color: #af9337;
+  color: #000000;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.ass button:hover{
+    background-color: #654321;
+}
+
+
+.dr {
+  text-align: center;
+  margin-top: 20px;
+  color: #777;
+}
+.starry{
+    color: #af9337;
+}
+p{
+    color: #998c75;
+}
+.img-container{
+ text-align: center;
+ 
+
+}
+.image-container {
+  position: relative;
+  padding: 20px;
+  margin-left: 25px;
+  margin-right: 25px;
+}
+
+.image-container img {
+  height: auto;
+}
+
+.image-container .button {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #af9337;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.image-container:hover .button {
+  opacity: 1;
+
+}
+h3{
+  font-family: cursive;
+}
+a{
+  text-decoration: none;
+}
+      
+</style>
+<body>
+    <div class="title-container">
+    <h1 class="title">FootStar</h1>
+    <h2 class="title">brilhe a cada passo!</h2>
+</div>
+    <header>
+      <nav>
+        <div class="side-by-side">
+        <div class="left-nav">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="prod.html">Produtos</a></li>
+          <li><a href="atdm.html">Atendimento</a></li>
+          <li><a href="us.html">Sobre nós</a></li>
+        </ul>
+    </div>
+        <div class="right-nav">
+          <ul>
+            <li><a href="cart.html"><img src="cart.png" width="25px"></a></li>
+            <li><a href="log.html"><img src="person.png" width="25px"></a></li>
+          </ul>
+        </div>
+    </div>
+      </nav>
+    </header>
+    <main>
+      <h2 class="left-h2">Conheça as novidades do site!</h2>
+    </br>
+    <div class="img-container">
+    <a href="prod.html"><img src="banner3.webp" width="1200px"></a>
+    </br>
+  </br>
+</br>
+    <a href="prod.html"><img src="banner2.webp" width="1200px"></a>
+  </br>
+</br>
+</br>
+<div class="side-by-side">
+<div class="image-container">
+  <h3>★Converse Chuck 70 All Star Halloween Black Cherry★</h3>
+  <img src="cherrystar.webp" width="300px" alt="Image">
+  <a button class="button" href="cart.html">❤️</a></button>
+</div>
+  <div class="image-container">
+    <h3>★CONVERSE ALL STAR CTAS HI DARK MOTH/HERLOO★</h3>
+    <img src="greystar.webp" width="300px" alt="Image">
+    <a button class="button" href="cart.html">❤️</a></button>
+  </div>
+    <div class="image-container">
+      <h3>★Converse Chuck Taylor All Star Iron Grey★</h3>
+      <img src="greyystar.webp" width="300px" alt="Image">
+      <a button class="button" href="cart.html">❤️</a></button>
+    </div>
+  </div>
+
+  </div>
+    </main>
+    <footer>
+        <footer>
+            <div class="footer-container">
+              <div class="navigation">
+                <h3>Navegação</h3>
+                <ul>
+                  <li><a href="prod.html">Produtos</a></li>
+                  <li><a href="atdm.html">Atendimento</a></li>
+                  <li><a href="index.html">Início</a></li>
+                  <li><a href="us.html">Sobre nós</a></li>
+                </ul>
+              </div>
+              <div class="social-media">
+                <h3>Redes Sociais</h3>
+                <ul>
+                  <li><a href="#">Facebook</a></li>
+                  <li><a href="#">Instagram</a></li>
+                </ul>
+              </div>
+              <div class="information">
+                <h3>Informações</h3>
+                <ul>
+                  <li><a href="#">Política de Privacidade</a></li>
+                  <li><a href="#">Termos de Serviço</a></li>
+                  <li><a href="#">Trocas e Devoluções</a></li>
+                </ul>
+              </div>
+              <div class="ass">
+                <h1 class="starry">StarrySteps</h1>
+                <p>Assine a assinatura StarrySteps e fique por dentro das últimas novidades e promoções!</p>
+                <form action="#" method="post">
+                  <input type="email" name="email" placeholder="Digite seu e-mail" required>
+                  <button type="submit">Assinar</button>
+                </form>
+              </div>
+            </div>
+            <div class="dr">
+              <p>© 2024 FootStar. Todos os direitos reservados.</p>
+            </div>
+          </footer>
+          
+    </footer>
+  </body>
+  </html>

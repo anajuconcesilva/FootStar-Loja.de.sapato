@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/jpg" href="icon.jpg"/>
+    <title>Sobre nós</title>
+</head>
+<style>
+    @font-face{
+        font-family: 'Starborn';
+        src: url('Starborn.otf') format('opentype'), url(Starborn.ttf) format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #998c75;
+  }
+h1{
+font-family: 'Starborn', Times, serif;
+font-size: 3em;
+
+text-align: center;
+}
+h1:hover{
+    color: #fff;
+}
+h2{
+    font-family: cursive;
+    text-align: center;
+    color:#654321;
+}
+
+.title-container {
+  width: 100%;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+}
+ 
+  header {
+    text-align: center;
+  }
+ 
+  nav {
+    background-color: #141003;
+    padding: 0,5px;
+  }
+ 
+  main {
+    padding: 20px;
+  }
+  .side-by-side{
+    display: flex;
+  }
+  .left-nav{
+    text-align: left;
+    flex: 1;
+    margin-left: 40px;
+  }
+  .right-nav{
+    text-align: right;
+    flex: 1;
+    margin-right: 40px;
+  }
+  .left-nav, .right-nav {
+            display: inline-block;
+            vertical-align: top;
+      
+        }
+        .left-nav ul, .right-nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .left-nav li {
+            display: inline-block;
+            margin-right: 10px;
+        }
+        .right-nav li{
+            display: inline-block;
+            margin-right: 15px;
+        }
+        .left-nav a, .right-nav a {
+            text-decoration: none;
+            color: #bfb38d;
+           
+        }
+        .left-nav a:hover{
+            color: #af9337;
+            position: relative;
+         transform: translate(-50%);
+            padding: 2px 5px;
+            text-align: center;
+
+        }
+
+        .right-nav a:hover{
+            color: #af9337;
+            position: relative;
+         transform: translate(-50%);
+            padding: 2px 5px;
+        }
+footer {
+  background-color: #141003;
+  padding: 5px 0;
+}
+
+.footer-container {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.navigation,
+.social-media,
+.information,
+.newsletter {
+  flex-basis: 25%;
+  padding: 0 15px;
+}
+
+.navigation h3,
+.social-media h3,
+.information h3,
+.newsletter h3 {
+  color:#998c75;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.navigation ul,
+.social-media ul,
+.information ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navigation li,
+.social-media li,
+.information li {
+  margin-bottom: 8px;
+}
+
+.navigation a,
+.social-media a,
+.information a {
+  color: #998c75;
+  text-decoration: none;
+}
+
+.ass form {
+  margin-top: 15px;
+}
+
+.ass input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #998c75;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.ass button {
+  background-color: #af9337;
+  color: #000000;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.ass button:hover{
+    background-color: #654321;
+}
+
+
+.dr {
+  text-align: center;
+  margin-top: 20px;
+  color: #777;
+}
+.starry{
+    color: #af9337;
+}
+p{
+    color: #998c75;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em;
+}
+
+.about-us {
+    background-color: #654321a4;
+    padding: 2em;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-us h1 {
+    font-size: 24px;
+    margin-top: 0;
+}
+.about-us h1:hover{
+    color: #af9337;
+}
+
+.our-story,.our-commitment,.customer-service {
+    background-color: #fff;
+    padding: 2em;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.join-community{
+    background-color: #654321a4;
+    padding: 2em;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+
+.speciall{
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.special{
+color: #141003;
+}
+button{
+    background-color: #af9337;
+  color: #000000;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;  
+}
+button:hover{
+    color: white;
+}
+	</style>
+</style>
+<body>
+    <div class="title-container">
+    <h1 class="title">Sobre</h1>
+    <h2 class="title">Conheça o FootStar!</h2>
+</div>
+    <header>
+      <nav>
+        <div class="side-by-side">
+        <div class="left-nav">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+          <li><a href="prod.html">Produtos</a></li>
+          <li><a href="atdm.html">Atendimento</a></li>
+          <li><a href="us.html">Sobre nós</a></li>
+        </ul>
+    </div>
+        <div class="right-nav">
+          <ul>
+            <li><a href="cart.html"><img src="cart.png" width="25px"></a></li>
+            <li><a href="log.html"><img src="person.png" width="25px"></a></li>
+          </ul>
+        </div>
+    </div>
+      </nav>
+    </header>
+    <main>
+        <section class="about-us">
+            <h1>Bem vindo ao Footstar</h1>
+            <p class="special">Footstar é uma loja virtual dedicada a fornecer calçados All Star de alta qualidade para clientes em todo o mundo. Nossa missão é oferecer uma ampla gama de produtos que atendam aos estilos e necessidades exclusivos de nossa diversificada base de clientes.</p>
+        </section>
+        <section class="our-story">
+            <h2 class="speciall">História</h2>
+            <p class="special">Fundada em 2024, a Footstar foi criada com a visão de se tornar o destino preferido dos calçados All Star online. Nossa equipe é apaixonada pela marca e por sua rica história, e nos esforçamos para oferecer aos nossos clientes uma experiência de compra excepcional que reflita nosso amor pelo produto.</p>        
+        </section>
+        <section class="our-commitment">
+            <h2 class="speciall">Compromisso com a Qualidade</h2>
+            <p class="special">Footstar, temos o compromisso de oferecer apenas os melhores calçados All Star do mercado. Selecionamos cuidadosamente cada produto para garantir que ele atenda aos nossos altos padrões de qualidade, estilo e conforto. Dos designs clássicos às últimas tendências, temos algo para todos.</p>
+        </section>
+        <section class="customer-service">
+            <h2 class="speciall">Atendimento ao Cliente</h2>
+            <p class="special">Temos orgulho de nosso excepcional atendimento ao cliente e nos dedicamos a fornecer uma experiência de compra perfeita para todos os nossos clientes. Quer você tenha alguma dúvida sobre um produto, precise de ajuda com um pedido ou apenas queira compartilhar seu amor pelos calçados All Star, nossa equipe está aqui para ajudá-lo.</p>
+        </section>
+        <section class="join-community">
+            <h1>StarrySteps</h1>
+            <p class="special">Convidamos você a se juntar à nossa comunidade de amantes do All Star e explorar nossa loja virtual hoje mesmo. Inscreva-se no nosso starrysteps para se manter atualizado sobre os produtos, promoções e eventos mais recentes e siga-nos nas redes sociais para se conectar com outros fãs e compartilhar sua experiência no Footstar.</p>
+            <button>Assinar</button>
+        </section> 
+    </main>
+    <footer>
+        <footer>
+            <div class="footer-container">
+              <div class="navigation">
+                <h3>Navegação</h3>
+                <ul>
+                  <li><a href="#">Produtos</a></li>
+                  <li><a href="#">Atendimento</a></li>
+                  <li><a href="#">Em alta</a></li>
+                  <li><a href="#">Sobre nós</a></li>
+                </ul>
+              </div>
+              <div class="social-media">
+                <h3>Redes Sociais</h3>
+                <ul>
+                  <li><a href="#">Facebook</a></li>
+                  <li><a href="#">Instagram</a></li>
+                </ul>
+              </div>
+              <div class="information">
+                <h3>Informações</h3>
+                <ul>
+                  <li><a href="#">Política de Privacidade</a></li>
+                  <li><a href="#">Termos de Serviço</a></li>
+                  <li><a href="#">Trocas e Devoluções</a></li>
+                </ul>
+              </div>
+              <div class="ass">
+                <h1 class="starry">StarrySteps</h1>
+                <p>Assine a assinatura StarrySteps e fique por dentro das últimas novidades e promoções!</p>
+                <form action="#" method="post">
+                  <input type="email" name="email" placeholder="Digite seu e-mail" required>
+                  <button type="submit">Assinar</button>
+                </form>
+              </div>
+            </div>
+            <div class="dr">
+              <p>© 2024 FootStar. Todos os direitos reservados.</p>
+            </div>
+          </footer>
+          
+    </footer>
+  </body>
+  </html>
